@@ -8,7 +8,9 @@
   - `cover-landscape-1920x1080.png`
   - `cover-portrait-800x1200.png`
   - `cover-square-800x800.png`
-- Видео-превью (15–20 сек, без звука) необязательно, его можно добавить позже.
+- Видео-превью (обязательны оба, 17 сек, без звука): `crazygames/videos/`
+  - Landscape video: `blue-monkey-landscape-1920x1080.mp4`
+  - Portrait video: `blue-monkey-portrait-1080x1620.mp4`
 
 ## Поля формы (English)
 
